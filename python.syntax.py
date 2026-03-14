@@ -1,0 +1,28 @@
+#print("Assalomu alaykum")
+# print('Hi guys')
+# print('Lorem ipsum')
+# print('Men "Lenovo" markasidagi kompyuter ishlataman.')
+# print("Men 'Iphone' markasidagi telefon ishlataman")
+print("Odami ersang, demagil odami,\nOniki, yo'q xalq g'amidin g'ami")
+print("\n <- yangi qatorga tushuradi back slesh")
+# Arifmetik amallar
+# print("Yig'indi +:")
+# print("Ayirma: -")
+# print("Ko'paytma:*")
+# print( "Bo'linma: /")
+# print(" ,<-  barchasi sig'sa bo'ladi")
+# print( 15 // 7)
+# print(5 ** 4, 12** 2)
+# print( 64 ** (1 / 2))
+# print(625 ** (1 /4))
+# print(12 % 5) #2
+# print(4 % 7) #5
+# print("Beshning kvadrati" ,5 ** 2,"ga teng")
+#Amaliyot 
+print("\"Nexia\", \"Tico\", 'Damas' ko\'rganlar qilar havas")
+print(' "Nexia", "Tico", \'Damas\' ko\'rganlar qilar havas')
+print("5-ning 4-darjasi", 5 ** 4) 
+print("22 ni 4 ga bo'lganda qoldiq" ,22 % 4)
+print("Tomonlari 125ga teng kvadratning yuzi", 125 ** 2, "va perimetri", 125 *4)
+print("Diametri 12 ga teng bo'lgan doiraning yuzini toping(π=3.14 deb oling)", 36*3.14)
+print("Tomonlari 3, 4, 5 ga teng bo'lgan uchburchakning yuzi", ((6-3)*(6-4)*(6-5))**(1/2), "ga teng")
